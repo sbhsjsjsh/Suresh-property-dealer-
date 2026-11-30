@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#132033" />
+      <stop offset="100%" stop-color="#080E18" />
+    </linearGradient>
+    <linearGradient id="gold-grad" x1="12" y1="10" x2="52" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7D57E" />
+      <stop offset="50%" stop-color="#D4A64A" />
+      <stop offset="100%" stop-color="#A67621" />
+    </linearGradient>
+    <linearGradient id="parcel-glow" x1="14" y1="16" x2="50" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5C45E" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#B48327" stop-opacity="0.06" />
+    </linearGradient>
+  </defs>
+
+  <!-- Deep Architectural Slate Crest -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bg-grad)" />
+  <rect x="3" y="3" width="58" height="58" rx="13" stroke="url(#gold-grad)" stroke-width="1.5" stroke-opacity="0.7" />
+
+  <!-- Subtle Inner Frame -->
+  <rect x="7" y="7" width="50" height="50" rx="9.5" stroke="#D4A64A" stroke-width="0.75" stroke-opacity="0.28" />
+
+  <!-- Architectural Parcel Polygon Emblem -->
+  <polygon
+    points="19,15 39,20 48,30 45,49 23,46 15,31"
+    fill="url(#parcel-glow)"
+    stroke="url(#gold-grad)"
+    stroke-width="1.4"
+    stroke-linejoin="round"
+    stroke-opacity="0.72"
+  />
+
+  <!-- Survey Corner Vertices -->
+  <circle cx="19" cy="15" r="1.6" fill="#F7D57E" />
+  <circle cx="48" cy="30" r="1.6" fill="#F7D57E" />
+  <circle cx="45" cy="49" r="1.6" fill="#F7D57E" />
+  <circle cx="15" cy="31" r="1.6" fill="#F7D57E" />
+
+  <!-- Cardinal North Compass Tick -->
+  <polygon points="32,8.5 34,12.5 32,11.6 30,12.5" fill="#F7D57E" />
+
+  <!-- Regal Serif S Monogram (Suresh / Sidhra) -->
+  <text
+    x="32"
+    y="42.5"
+    text-anchor="middle"
+    fill="url(#gold-grad)"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="31"
+    font-weight="700"
+  >
+    S
+  </text>
+</svg>
