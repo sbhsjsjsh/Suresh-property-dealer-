@@ -54,9 +54,6 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Suresh Property Dealer' }],
   creator: 'Suresh Property Dealer',
-  verification: {
-    google: 'ZS7Ji6uzAvCK4ZWV-kfNVwciVcpp0w9o9JPaGPKRc4Q',
-  },
   robots: {
     index: true,
     follow: true,
