@@ -84,6 +84,9 @@ export const metadata: Metadata = {
       },
     ],
   },
+  verification: {
+    google: 'vjXGby_gWv7YCoA4XVg2wFh-GhCDbgFpu2rW3GDD9sE',
+  },
   twitter: {
     card: 'summary_large_image',
     title: SITE_TITLE,
